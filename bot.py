@@ -10,7 +10,7 @@ BASE_URL = "https://www.ivasms.com"
 EMAIL = "asmeralselwi103@gmail.com"
 PASSWORD = "Mohammed Saeed 123"
 
-BOT_TOKEN = "7973758315:AAGcsrLG2Ex7WHvXg_o02u7vYrAMU9bP9W8"
+BOT_TOKEN = "8325061391:AAESPAfQ93gf79feMa8YgRMCOgTSHxGnu40"
 CHAT_ID = "-1003745034804"
 
 COOKIE_FILE = "session.json"
